@@ -1,0 +1,7 @@
+.container {
+  width: 256px;
+  color: white;
+  background-color: rgb(15, 15, 15);
+
+  padding: 10px;
+}

@@ -1,26 +1,15 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
-
-body{
-  background: linear-gradient(to left, #58f770, #aa58ed);
-  background-size: 400%;
-  animation: cambiarColor 2s ease-in alternate infinite;
-}
-
 @keyframes cambiarColor {
-  0%{
+  0% {
     background-position: 25% 50%;
   }
-  100%{
+  100% {
     background-position: 50% 100%;
   }
 }
 
-button{
+/* Create a reusable component */
+
+button {
   padding: 10px;
   background-color: #2e518b;
   color: #ffffff;
@@ -28,12 +17,7 @@ button{
   border-radius: 50px;
   margin: 10px;
   border: none;
-}
 
-input{
-  width: 50%;
-  padding: 10px;
-  border-radius: 20px;
-  border: none;
-  outline: none;
+  max-width: 180px;
+  margin: 0px auto;
 }
